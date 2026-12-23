@@ -1,1 +1,75 @@
-u
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050713" />
+  <title>Holographic Hand Controller</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">✧</span>
+        <div>
+          <h1>HOLO<span>CONTROL</span></h1>
+          <p>AI GESTURE INTERFACE</p>
+        </div>
+      </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">NEXT GENERATION INTERACTION</div>
+      <h2>CONTROL YOUR<br /><span>WORLD</span></h2>
+      <p>Interact with a virtual environment using nothing but your hands.</p>
+    </section>
+
+    <section class="scanner">
+      <div class="scanner-header">
+        <span>HAND TRACKING MODULE</span>
+        <span id="trackingStatus">STANDBY</span>
+      </div>
+
+      <div class="camera-area">
+        <video id="camera" autoplay playsinline muted></video>
+        <canvas id="output"></canvas>
+        <div class="scan-overlay" id="scanOverlay">
+          <div class="scan-ring">✧</div>
+          <h3>HOLOGRAPHIC SCANNER</h3>
+          <p>Activate camera to begin tracking</p>
+          <button id="startBtn">INITIALIZE CAMERA</button>
+        </div>
+      </div>
+
+      <div class="scanner-footer">
+        <span>CAMERA: <b id="cameraStatus">OFFLINE</b></span>
+        <span>LANDMARKS: <b id="landmarkCount">0 / 21</b></span>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div class="metric">
+        <span>HANDS</span>
+        <strong id="hands">00</strong>
+      </div>
+      <div class="metric">
+        <span>GESTURE</span>
+        <strong id="gesture">---</strong>
+      </div>
+      <div class="metric">
+        <span>AI STATUS</span>
+        <strong id="aiStatus">IDLE</strong>
+      </div>
+    </section>
+
+    <footer>HOLOCONTROL © 2026 · INTERACT BEYOND LIMITS</footer>
+  </main>
+</body>
+</html>
